@@ -1,5 +1,13 @@
 <div align="center">
 
+<p align="center">
+  <a href="./README.md" title="Read in English"><img src="https://img.shields.io/badge/EN-English-58a6ff?style=flat-square&amp;labelColor=21262d" alt="English" /></a>
+  &nbsp;
+  <a href="./README.ja.md" title="日本語で読む"><img src="https://img.shields.io/badge/JA-日本語-58a6ff?style=flat-square&amp;labelColor=21262d" alt="日本語" /></a>
+  &nbsp;
+  <a href="./README.de.md" title="Auf Deutsch lesen"><img src="https://img.shields.io/badge/DE-Deutsch-58a6ff?style=flat-square&amp;labelColor=21262d" alt="Deutsch" /></a>
+</p>
+
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
