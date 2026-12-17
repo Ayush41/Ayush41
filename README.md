@@ -119,5 +119,6 @@
 <td width="38%" valign="middle" align="right"><a href="https://github.com/ayush41">GitHub</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>Ayush Raj · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ayush41">GitSkins</a></sub></p>
+<!--
+<p align="center"><sub>Ayush Raj · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ayush41">GitSkins</a></sub></p> 
+-->
